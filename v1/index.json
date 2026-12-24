@@ -1,0 +1,1337 @@
+{
+ "schemaVersion": 1,
+ "writtenAt": "2026-12-24T15:13:33.996Z",
+ "catalogue": 166,
+ "courses": {
+  "1": {
+   "bakedAt": "2026-12-24T05:15:54.836Z",
+   "sourceSha": "5ee82eb8969efad8",
+   "bytes": 1692266,
+   "gzBytes": 322534,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true
+  },
+  "3": {
+   "bakedAt": "2026-12-24T09:13:05.861Z",
+   "sourceSha": "28ce195a46be5937",
+   "bytes": 523138,
+   "gzBytes": 103945,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false
+  },
+  "6": {
+   "bakedAt": "2026-12-24T14:26:13.825Z",
+   "sourceSha": "914e9e76a7d630e1",
+   "bytes": 1734616,
+   "gzBytes": 329002,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "7": {
+   "bakedAt": "2026-12-24T09:37:20.807Z",
+   "sourceSha": "b31e1ca48668e89e",
+   "bytes": 1734973,
+   "gzBytes": 329121,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "11": {
+   "bakedAt": "2026-12-24T10:39:28.452Z",
+   "sourceSha": "36a2b541deee3079",
+   "bytes": 1060758,
+   "gzBytes": 214609,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "12": {
+   "bakedAt": "2026-12-24T05:23:07.375Z",
+   "sourceSha": "ca487d2b526f8c45",
+   "bytes": 550557,
+   "gzBytes": 117287,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "13": {
+   "bakedAt": "2026-12-24T05:22:32.941Z",
+   "sourceSha": "4305086d9aa5fd8a",
+   "bytes": 656851,
+   "gzBytes": 139334,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "14": {
+   "bakedAt": "2026-12-24T05:22:38.076Z",
+   "sourceSha": "e33bd1579d4a0afe",
+   "bytes": 1224567,
+   "gzBytes": 242123,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "15": {
+   "bakedAt": "2026-12-24T05:27:25.217Z",
+   "sourceSha": "06608c7a8cf2c184",
+   "bytes": 702997,
+   "gzBytes": 148026,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "17": {
+   "bakedAt": "2026-12-24T06:02:01.492Z",
+   "sourceSha": "f48b1b485dbb558b",
+   "bytes": 570738,
+   "gzBytes": 120897,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "18": {
+   "bakedAt": "2026-12-24T11:05:50.440Z",
+   "sourceSha": "0514177c295c87b1",
+   "bytes": 243024,
+   "gzBytes": 48153,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true
+  },
+  "19": {
+   "bakedAt": "2026-12-24T11:06:55.438Z",
+   "sourceSha": "48f6199a1d1f9520",
+   "bytes": 173379,
+   "gzBytes": 35518,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "21": {
+   "bakedAt": "2026-12-24T06:09:44.859Z",
+   "sourceSha": "0a4540ca21e19620",
+   "bytes": 473102,
+   "gzBytes": 93762,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "22": {
+   "bakedAt": "2026-12-24T12:20:54.551Z",
+   "sourceSha": "77d19ab7fa74e60c",
+   "bytes": 2331757,
+   "gzBytes": 410680,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false,
+   "trimmed": {
+    "buildings": 15139
+   }
+  },
+  "23": {
+   "bakedAt": "2026-12-24T07:16:46.652Z",
+   "sourceSha": "baf265b21d22e241",
+   "bytes": 2537406,
+   "gzBytes": 461960,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false,
+   "trimmed": {
+    "buildings": 15276
+   }
+  },
+  "24": {
+   "bakedAt": "2026-12-24T06:42:50.411Z",
+   "sourceSha": "c1b5383ee6d21c4e",
+   "bytes": 1502222,
+   "gzBytes": 289968,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "25": {
+   "bakedAt": "2026-12-24T12:35:15.934Z",
+   "sourceSha": "8e19d17b5c6bf37c",
+   "bytes": 753608,
+   "gzBytes": 147914,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "29": {
+   "bakedAt": "2026-12-24T13:31:15.528Z",
+   "sourceSha": "b6c3ef8e63d31cd0",
+   "bytes": 2961738,
+   "gzBytes": 544654,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false,
+   "trimmed": {
+    "buildings": 5948
+   }
+  },
+  "30": {
+   "bakedAt": "2026-12-24T07:55:12.655Z",
+   "sourceSha": "d59dd8aa54b49037",
+   "bytes": 298375,
+   "gzBytes": 64644,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "32": {
+   "bakedAt": "2026-12-24T08:43:33.321Z",
+   "sourceSha": "48251eed1812b47d",
+   "bytes": 377561,
+   "gzBytes": 66826,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "37": {
+   "bakedAt": "2026-12-24T13:34:05.822Z",
+   "sourceSha": "1dabaa9cb770d50a",
+   "bytes": 567094,
+   "gzBytes": 111521,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false
+  },
+  "41": {
+   "bakedAt": "2026-12-24T14:01:49.189Z",
+   "sourceSha": "dceb4ea2165bb35b",
+   "bytes": 576146,
+   "gzBytes": 103777,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "42": {
+   "bakedAt": "2026-12-24T09:35:31.562Z",
+   "sourceSha": "cbeaf1f11ed6d4d5",
+   "bytes": 692240,
+   "gzBytes": 126620,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "43": {
+   "bakedAt": "2026-12-24T08:12:25.945Z",
+   "sourceSha": "64f489db9ee97bb2",
+   "bytes": 825043,
+   "gzBytes": 158150,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false
+  },
+  "44": {
+   "bakedAt": "2026-12-24T08:59:32.706Z",
+   "sourceSha": "398ac4bdeac0dcc3",
+   "bytes": 339474,
+   "gzBytes": 72622,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false
+  },
+  "49": {
+   "bakedAt": "2026-12-24T14:04:29.767Z",
+   "sourceSha": "241c3c09236c0df3",
+   "bytes": 2104958,
+   "gzBytes": 360415,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "50": {
+   "bakedAt": "2026-12-24T14:22:22.354Z",
+   "sourceSha": "5bafaf85460ee726",
+   "bytes": 965972,
+   "gzBytes": 196766,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "51": {
+   "bakedAt": "2026-12-24T09:59:42.688Z",
+   "sourceSha": "ab46e6a4ee693915",
+   "bytes": 2812926,
+   "gzBytes": 539453,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false,
+   "trimmed": {
+    "buildings": 3911
+   }
+  },
+  "53": {
+   "bakedAt": "2026-12-24T08:33:25.423Z",
+   "sourceSha": "f972b378c79f4f06",
+   "bytes": 4707501,
+   "gzBytes": 721695,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false,
+   "trimmed": {
+    "buildings": 11102
+   }
+  },
+  "56": {
+   "bakedAt": "2026-12-24T09:21:38.055Z",
+   "sourceSha": "1005476ae282aff7",
+   "bytes": 218438,
+   "gzBytes": 44784,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "66": {
+   "bakedAt": "2026-12-24T14:42:51.539Z",
+   "sourceSha": "75f0e544694a21ea",
+   "bytes": 2345593,
+   "gzBytes": 408527,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false,
+   "trimmed": {
+    "buildings": 2380
+   }
+  },
+  "69": {
+   "bakedAt": "2026-12-24T08:53:58.410Z",
+   "sourceSha": "4940b11dec5fcd6a",
+   "bytes": 598222,
+   "gzBytes": 116593,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false
+  },
+  "73": {
+   "bakedAt": "2026-12-24T14:48:42.096Z",
+   "sourceSha": "d987f8e975d91ec7",
+   "bytes": 1438581,
+   "gzBytes": 276803,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "79": {
+   "bakedAt": "2026-12-24T14:58:33.043Z",
+   "sourceSha": "56a367edbd836e7f",
+   "bytes": 981608,
+   "gzBytes": 205696,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false
+  },
+  "80": {
+   "bakedAt": "2026-12-24T09:15:00.020Z",
+   "sourceSha": "9c6ba1f5f5296648",
+   "bytes": 563890,
+   "gzBytes": 121442,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false
+  },
+  "84": {
+   "bakedAt": "2026-12-24T09:59:39.455Z",
+   "sourceSha": "d47c4d4d1a7f546c",
+   "bytes": 2215124,
+   "gzBytes": 391630,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false,
+   "trimmed": {
+    "buildings": 4292
+   }
+  },
+  "88": {
+   "bakedAt": "2026-12-24T15:12:25.011Z",
+   "sourceSha": "1eaa696a6a6712c5",
+   "bytes": 1164533,
+   "gzBytes": 207605,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false
+  },
+  "94": {
+   "bakedAt": "2026-12-24T09:30:39.405Z",
+   "sourceSha": "99355d57bfe77e7f",
+   "bytes": 121743,
+   "gzBytes": 24386,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "102": {
+   "bakedAt": "2026-12-24T05:16:25.892Z",
+   "sourceSha": "a7c7e6a9b51ab720",
+   "bytes": 163303,
+   "gzBytes": 34171,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "104": {
+   "bakedAt": "2026-12-24T05:25:10.077Z",
+   "sourceSha": "9dcd5fa8ba4d2654",
+   "bytes": 688773,
+   "gzBytes": 140169,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "106": {
+   "bakedAt": "2026-12-24T05:21:04.664Z",
+   "sourceSha": "a162fecb2a0b242f",
+   "bytes": 685518,
+   "gzBytes": 139500,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "107": {
+   "bakedAt": "2026-12-24T09:38:35.117Z",
+   "sourceSha": "2936b876e780d333",
+   "bytes": 681842,
+   "gzBytes": 124077,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "109": {
+   "bakedAt": "2026-12-24T10:26:04.537Z",
+   "sourceSha": "54ac64a233aca1f7",
+   "bytes": 688557,
+   "gzBytes": 140154,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "114": {
+   "bakedAt": "2026-12-24T10:17:19.341Z",
+   "sourceSha": "0ebf4ca085bf832d",
+   "bytes": 1295026,
+   "gzBytes": 252483,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "115": {
+   "bakedAt": "2026-12-24T05:19:57.916Z",
+   "sourceSha": "e1ed64594e68b117",
+   "bytes": 1498363,
+   "gzBytes": 289408,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true
+  },
+  "116": {
+   "bakedAt": "2026-12-24T05:20:34.908Z",
+   "sourceSha": "cbca94c234f2536b",
+   "bytes": 671418,
+   "gzBytes": 133194,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true
+  },
+  "117": {
+   "bakedAt": "2026-12-24T05:29:10.619Z",
+   "sourceSha": "f7ab66fea37125eb",
+   "bytes": 415061,
+   "gzBytes": 80972,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true
+  },
+  "123": {
+   "bakedAt": "2026-12-24T09:45:54.755Z",
+   "sourceSha": "0772bc436b02ff01",
+   "bytes": 3072063,
+   "gzBytes": 409809,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true,
+   "trimmed": {
+    "buildings": 684
+   }
+  },
+  "124": {
+   "bakedAt": "2026-12-24T10:29:08.824Z",
+   "sourceSha": "e354829fe4ca2e52",
+   "bytes": 5738899,
+   "gzBytes": 700018,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true,
+   "trimmed": {
+    "buildings": 10771
+   }
+  },
+  "125": {
+   "bakedAt": "2026-12-24T11:01:26.200Z",
+   "sourceSha": "dbfd971763f6ec0b",
+   "bytes": 1649770,
+   "gzBytes": 302207,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "126": {
+   "bakedAt": "2026-12-24T10:21:19.063Z",
+   "sourceSha": "df34005e03b2943f",
+   "bytes": 537056,
+   "gzBytes": 102049,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true
+  },
+  "140": {
+   "bakedAt": "2026-12-24T05:34:12.424Z",
+   "sourceSha": "7aadf4f8d85080f9",
+   "bytes": 3671815,
+   "gzBytes": 678919,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true,
+   "trimmed": {
+    "buildings": 7608
+   }
+  },
+  "141": {
+   "bakedAt": "2026-12-24T06:35:05.790Z",
+   "sourceSha": "ee30de54628be260",
+   "bytes": 1430624,
+   "gzBytes": 284389,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true
+  },
+  "142": {
+   "bakedAt": "2026-12-24T10:06:27.587Z",
+   "sourceSha": "bc0675d682d7357a",
+   "bytes": 2287820,
+   "gzBytes": 366632,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true
+  },
+  "143": {
+   "bakedAt": "2026-12-24T10:31:56.100Z",
+   "sourceSha": "5e7f7e44d7af193c",
+   "bytes": 168431,
+   "gzBytes": 29957,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "146": {
+   "bakedAt": "2026-12-24T11:24:55.721Z",
+   "sourceSha": "372f5d99f804ea61",
+   "bytes": 2483207,
+   "gzBytes": 407334,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false,
+   "trimmed": {
+    "buildings": 3089
+   }
+  },
+  "147": {
+   "bakedAt": "2026-12-24T10:23:06.743Z",
+   "sourceSha": "944ffc8a1009ab1b",
+   "bytes": 2424564,
+   "gzBytes": 415420,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true,
+   "trimmed": {
+    "buildings": 3787
+   }
+  },
+  "149": {
+   "bakedAt": "2026-12-24T05:50:42.725Z",
+   "sourceSha": "b779482aab37d3a2",
+   "bytes": 494202,
+   "gzBytes": 105159,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false
+  },
+  "153": {
+   "bakedAt": "2026-12-24T06:40:05.289Z",
+   "sourceSha": "c4fe3127f39504a3",
+   "bytes": 2286353,
+   "gzBytes": 409821,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true,
+   "trimmed": {
+    "buildings": 2113
+   }
+  },
+  "154": {
+   "bakedAt": "2026-12-24T10:13:53.618Z",
+   "sourceSha": "5b024ab96a98cc50",
+   "bytes": 456396,
+   "gzBytes": 83037,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true
+  },
+  "156": {
+   "bakedAt": "2026-12-24T10:49:03.773Z",
+   "sourceSha": "cf0d302e9da05199",
+   "bytes": 240883,
+   "gzBytes": 48309,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "163": {
+   "bakedAt": "2026-12-24T11:48:15.675Z",
+   "sourceSha": "746f3e10b3a1bb0d",
+   "bytes": 518508,
+   "gzBytes": 112240,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false
+  },
+  "164": {
+   "bakedAt": "2026-12-24T10:48:45.355Z",
+   "sourceSha": "a986ee3a1aae372d",
+   "bytes": 1454995,
+   "gzBytes": 273020,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "166": {
+   "bakedAt": "2026-12-24T06:03:56.980Z",
+   "sourceSha": "aff5571dd27250e2",
+   "bytes": 2402457,
+   "gzBytes": 404434,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true,
+   "trimmed": {
+    "buildings": 2784
+   }
+  },
+  "168": {
+   "bakedAt": "2026-12-24T05:47:49.074Z",
+   "sourceSha": "d05480dea08a019b",
+   "bytes": 168712,
+   "gzBytes": 32988,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "170": {
+   "bakedAt": "2026-12-24T06:42:05.437Z",
+   "sourceSha": "b1704c235a98d7cc",
+   "bytes": 761756,
+   "gzBytes": 155055,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "171": {
+   "bakedAt": "2026-12-24T10:36:12.224Z",
+   "sourceSha": "a6173c92615fb10b",
+   "bytes": 1762816,
+   "gzBytes": 327220,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false
+  },
+  "172": {
+   "bakedAt": "2026-12-24T11:03:06.165Z",
+   "sourceSha": "913336f500d15d4a",
+   "bytes": 1558883,
+   "gzBytes": 305566,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "173": {
+   "bakedAt": "2026-12-24T12:10:26.747Z",
+   "sourceSha": "fd6d3f9e5ac56ac2",
+   "bytes": 1160799,
+   "gzBytes": 224447,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "174": {
+   "bakedAt": "2026-12-24T11:02:18.009Z",
+   "sourceSha": "d5434de034974c18",
+   "bytes": 1112049,
+   "gzBytes": 221527,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "177": {
+   "bakedAt": "2026-12-24T06:05:11.720Z",
+   "sourceSha": "36444d5e1b91f34c",
+   "bytes": 755301,
+   "gzBytes": 145687,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true
+  },
+  "178": {
+   "bakedAt": "2026-12-24T07:03:05.777Z",
+   "sourceSha": "433229fe619784eb",
+   "bytes": 768969,
+   "gzBytes": 148620,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true
+  },
+  "180": {
+   "bakedAt": "2026-12-24T12:32:43.114Z",
+   "sourceSha": "b4f41fcea549c99c",
+   "bytes": 1597096,
+   "gzBytes": 312699,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false,
+   "chunks": 7
+  },
+  "183": {
+   "bakedAt": "2026-12-24T06:02:21.383Z",
+   "sourceSha": "5f79eac2a11d92ed",
+   "bytes": 585015,
+   "gzBytes": 112925,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true
+  },
+  "184": {
+   "bakedAt": "2026-12-24T06:10:11.179Z",
+   "sourceSha": "5aedf7368d1c648d",
+   "bytes": 1630356,
+   "gzBytes": 311600,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "186": {
+   "bakedAt": "2026-12-24T07:04:12.218Z",
+   "sourceSha": "8bbc1b54332f0e18",
+   "bytes": 1016754,
+   "gzBytes": 199527,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "188": {
+   "bakedAt": "2026-12-24T11:03:43.943Z",
+   "sourceSha": "a02d8bd1cd295532",
+   "bytes": 512960,
+   "gzBytes": 91369,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "193": {
+   "bakedAt": "2026-12-24T12:54:32.794Z",
+   "sourceSha": "25ec454dd23f6eed",
+   "bytes": 855562,
+   "gzBytes": 169840,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "194": {
+   "bakedAt": "2026-12-24T11:11:20.793Z",
+   "sourceSha": "6ffc9f2709fb8ea0",
+   "bytes": 1188752,
+   "gzBytes": 236033,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "195": {
+   "bakedAt": "2026-12-24T06:06:48.266Z",
+   "sourceSha": "e7cdad506251c3b6",
+   "bytes": 846676,
+   "gzBytes": 165979,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "196": {
+   "bakedAt": "2026-12-24T06:04:34.058Z",
+   "sourceSha": "60de118295a5c382",
+   "bytes": 794412,
+   "gzBytes": 161158,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "197": {
+   "bakedAt": "2026-12-24T06:26:44.420Z",
+   "sourceSha": "5919a5915d79866b",
+   "bytes": 1094399,
+   "gzBytes": 203092,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "198": {
+   "bakedAt": "2026-12-24T07:20:50.800Z",
+   "sourceSha": "c68263f9d48bc3c5",
+   "bytes": 1079337,
+   "gzBytes": 199847,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "199": {
+   "bakedAt": "2026-12-24T11:30:16.792Z",
+   "sourceSha": "a9d7e0014dc2883e",
+   "bytes": 952421,
+   "gzBytes": 161179,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false
+  },
+  "202": {
+   "bakedAt": "2026-12-24T11:08:55.683Z",
+   "sourceSha": "ecb278cb8ee2b341",
+   "bytes": 2235650,
+   "gzBytes": 404254,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true,
+   "trimmed": {
+    "buildings": 10314
+   }
+  },
+  "204": {
+   "bakedAt": "2026-12-24T13:28:00.623Z",
+   "sourceSha": "2465ddde0d6db119",
+   "bytes": 1354249,
+   "gzBytes": 232512,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "205": {
+   "bakedAt": "2026-12-24T11:13:23.918Z",
+   "sourceSha": "23e4a0d3eeabc25b",
+   "bytes": 2494760,
+   "gzBytes": 429317,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true,
+   "trimmed": {
+    "buildings": 4271
+   }
+  },
+  "209": {
+   "bakedAt": "2026-12-24T06:31:33.031Z",
+   "sourceSha": "e7b8de70624a0325",
+   "bytes": 5723355,
+   "gzBytes": 884429,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false,
+   "trimmed": {
+    "buildings": 12694
+   }
+  },
+  "210": {
+   "bakedAt": "2026-12-24T06:51:07.406Z",
+   "sourceSha": "de2e7d557e39dc63",
+   "bytes": 541261,
+   "gzBytes": 112466,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "211": {
+   "bakedAt": "2026-12-24T07:37:07.342Z",
+   "sourceSha": "1648ce6140583b67",
+   "bytes": 396582,
+   "gzBytes": 74316,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "212": {
+   "bakedAt": "2026-12-24T11:55:35.071Z",
+   "sourceSha": "ef3234809000a64b",
+   "bytes": 407738,
+   "gzBytes": 72219,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "213": {
+   "bakedAt": "2026-12-24T11:25:13.232Z",
+   "sourceSha": "6f35753354564f9d",
+   "bytes": 392170,
+   "gzBytes": 73543,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "214": {
+   "bakedAt": "2026-12-24T13:54:58.621Z",
+   "sourceSha": "8794bb357cefc215",
+   "bytes": 2365384,
+   "gzBytes": 409749,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false,
+   "trimmed": {
+    "buildings": 353
+   }
+  },
+  "215": {
+   "bakedAt": "2026-12-24T11:33:50.271Z",
+   "sourceSha": "c51c602640f44033",
+   "bytes": 2328825,
+   "gzBytes": 405919,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "216": {
+   "bakedAt": "2026-12-24T06:53:41.972Z",
+   "sourceSha": "81e2dba8680b123c",
+   "bytes": 2365383,
+   "gzBytes": 409742,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false,
+   "trimmed": {
+    "buildings": 353
+   }
+  },
+  "217": {
+   "bakedAt": "2026-12-24T06:11:39.157Z",
+   "sourceSha": "58ff9d2e056a4177",
+   "bytes": 1027589,
+   "gzBytes": 204287,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "218": {
+   "bakedAt": "2026-12-24T07:07:22.996Z",
+   "sourceSha": "3294d07d12f1d1e4",
+   "bytes": 996387,
+   "gzBytes": 197317,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "219": {
+   "bakedAt": "2026-12-24T07:53:25.404Z",
+   "sourceSha": "3fe5879c4636153f",
+   "bytes": 996387,
+   "gzBytes": 197314,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "227": {
+   "bakedAt": "2026-12-24T11:46:14.904Z",
+   "sourceSha": "1ab781fa58c5365d",
+   "bytes": 899803,
+   "gzBytes": 179217,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "228": {
+   "bakedAt": "2026-12-24T14:19:37.749Z",
+   "sourceSha": "cd44a4b00a601884",
+   "bytes": 1044779,
+   "gzBytes": 205282,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false
+  },
+  "229": {
+   "bakedAt": "2026-12-24T11:57:59.996Z",
+   "sourceSha": "ae8def0f21e65881",
+   "bytes": 997221,
+   "gzBytes": 197442,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "230": {
+   "bakedAt": "2026-12-24T06:27:11.670Z",
+   "sourceSha": "fd39f82b7f9f2715",
+   "bytes": 997221,
+   "gzBytes": 197442,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "231": {
+   "bakedAt": "2026-12-24T07:22:55.299Z",
+   "sourceSha": "973e988975bddad4",
+   "bytes": 997221,
+   "gzBytes": 197440,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "232": {
+   "bakedAt": "2026-12-24T08:13:42.462Z",
+   "sourceSha": "fb2f230198e3acb6",
+   "bytes": 767576,
+   "gzBytes": 152714,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false
+  },
+  "233": {
+   "bakedAt": "2026-12-24T12:46:25.560Z",
+   "sourceSha": "bd1b5b4aaa502c0d",
+   "bytes": 578192,
+   "gzBytes": 97131,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false
+  },
+  "234": {
+   "bakedAt": "2026-12-24T12:01:46.941Z",
+   "sourceSha": "84f67d544f80b6ba",
+   "bytes": 678145,
+   "gzBytes": 136944,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "236": {
+   "bakedAt": "2026-12-24T14:43:09.047Z",
+   "sourceSha": "c39c29f44d282e3f",
+   "bytes": 2437048,
+   "gzBytes": 408353,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false,
+   "trimmed": {
+    "buildings": 2648
+   }
+  },
+  "237": {
+   "bakedAt": "2026-12-24T12:19:13.520Z",
+   "sourceSha": "d46b61c77fe125ef",
+   "bytes": 2291632,
+   "gzBytes": 405324,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false,
+   "trimmed": {
+    "buildings": 600
+   }
+  },
+  "238": {
+   "bakedAt": "2026-12-24T07:40:48.762Z",
+   "sourceSha": "049aa9e3f53af7fc",
+   "bytes": 336572,
+   "gzBytes": 56102,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false
+  },
+  "243": {
+   "bakedAt": "2026-12-24T07:39:35.754Z",
+   "sourceSha": "bf02d529b271b291",
+   "bytes": 365492,
+   "gzBytes": 73579,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "245": {
+   "bakedAt": "2026-12-24T08:33:59.424Z",
+   "sourceSha": "1a1629312a274d9f",
+   "bytes": 1337622,
+   "gzBytes": 259104,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "246": {
+   "bakedAt": "2026-12-24T13:10:09.492Z",
+   "sourceSha": "cb235b77c0269e59",
+   "bytes": 1005931,
+   "gzBytes": 176460,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false
+  },
+  "247": {
+   "bakedAt": "2026-12-24T12:17:18.955Z",
+   "sourceSha": "47bee64a584f2277",
+   "bytes": 1120705,
+   "gzBytes": 215650,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "248": {
+   "bakedAt": "2026-12-24T15:05:23.721Z",
+   "sourceSha": "affff3070da24b44",
+   "bytes": 1144877,
+   "gzBytes": 218586,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "252": {
+   "bakedAt": "2026-12-24T08:03:30.507Z",
+   "sourceSha": "1a7f7f68b47478cd",
+   "bytes": 1348726,
+   "gzBytes": 264224,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false
+  },
+  "254": {
+   "bakedAt": "2026-12-24T06:59:44.497Z",
+   "sourceSha": "08923ea1509c7b0e",
+   "bytes": 2040119,
+   "gzBytes": 409698,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false,
+   "trimmed": {
+    "buildings": 1160
+   }
+  },
+  "256": {
+   "bakedAt": "2026-12-24T07:55:07.801Z",
+   "sourceSha": "0114e2e2c5892df1",
+   "bytes": 1022425,
+   "gzBytes": 202190,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "257": {
+   "bakedAt": "2026-12-24T09:28:06.707Z",
+   "sourceSha": "9d92d7f8672bb1d9",
+   "bytes": 554544,
+   "gzBytes": 108165,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false,
+   "chunks": 5
+  },
+  "258": {
+   "bakedAt": "2026-12-24T13:40:21.845Z",
+   "sourceSha": "4fc10ffc546e7e69",
+   "bytes": 4292894,
+   "gzBytes": 708759,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false,
+   "trimmed": {
+    "buildings": 2442
+   }
+  },
+  "259": {
+   "bakedAt": "2026-12-24T12:37:55.075Z",
+   "sourceSha": "923ec506f13e5b0a",
+   "bytes": 860322,
+   "gzBytes": 164762,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false
+  },
+  "260": {
+   "bakedAt": "2026-12-24T12:51:06.715Z",
+   "sourceSha": "5b46fb1078aab8b4",
+   "bytes": 2241922,
+   "gzBytes": 403944,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false,
+   "trimmed": {
+    "buildings": 8929
+   }
+  },
+  "261": {
+   "bakedAt": "2026-12-24T08:26:21.862Z",
+   "sourceSha": "1df2eccecd11f112",
+   "bytes": 1158175,
+   "gzBytes": 224119,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "262": {
+   "bakedAt": "2026-12-24T07:15:53.704Z",
+   "sourceSha": "e8696586089c39cd",
+   "bytes": 6225694,
+   "gzBytes": 1093345,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false,
+   "trimmed": {
+    "buildings": 14320
+   }
+  },
+  "263": {
+   "bakedAt": "2026-12-24T08:11:40.257Z",
+   "sourceSha": "e43a225e8357a2ca",
+   "bytes": 4557571,
+   "gzBytes": 801378,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false,
+   "trimmed": {
+    "buildings": 11279
+   }
+  },
+  "264": {
+   "bakedAt": "2026-12-24T09:44:24.215Z",
+   "sourceSha": "37f1e0278b0f53ff",
+   "bytes": 3227318,
+   "gzBytes": 577770,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false,
+   "trimmed": {
+    "buildings": 6603
+   }
+  },
+  "265": {
+   "bakedAt": "2026-12-24T14:05:38.006Z",
+   "sourceSha": "519363258ccd7382",
+   "bytes": 2988760,
+   "gzBytes": 501888,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false,
+   "trimmed": {
+    "buildings": 2401
+   }
+  },
+  "266": {
+   "bakedAt": "2026-12-24T12:53:40.564Z",
+   "sourceSha": "3a38d940151ed69a",
+   "bytes": 4415413,
+   "gzBytes": 786094,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false,
+   "trimmed": {
+    "buildings": 9480
+   }
+  },
+  "268": {
+   "bakedAt": "2026-12-24T13:07:57.940Z",
+   "sourceSha": "14146627ce465743",
+   "bytes": 2143304,
+   "gzBytes": 407613,
+   "waterway": false,
+   "landscape": true,
+   "elevation": false,
+   "trimmed": {
+    "buildings": 3375
+   }
+  },
+  "269": {
+   "bakedAt": "2026-12-24T08:50:21.493Z",
+   "sourceSha": "a12ab566203c3fad",
+   "bytes": 2151968,
+   "gzBytes": 409942,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false,
+   "trimmed": {
+    "buildings": 3530
+   }
+  },
+  "270": {
+   "bakedAt": "2026-12-24T07:31:37.138Z",
+   "sourceSha": "77b0968b38112df5",
+   "bytes": 2143636,
+   "gzBytes": 405787,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false,
+   "trimmed": {
+    "buildings": 2926
+   }
+  },
+  "271": {
+   "bakedAt": "2026-12-24T08:27:46.310Z",
+   "sourceSha": "a9b74057ab16d927",
+   "bytes": 1785695,
+   "gzBytes": 354265,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "272": {
+   "bakedAt": "2026-12-24T10:00:13.561Z",
+   "sourceSha": "ef97e28e3062d49e",
+   "bytes": 1350312,
+   "gzBytes": 255018,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  },
+  "276": {
+   "bakedAt": "2026-12-24T13:09:39.200Z",
+   "sourceSha": "d8d06ffdbf712c3f",
+   "bytes": 503091,
+   "gzBytes": 89476,
+   "waterway": true,
+   "landscape": true,
+   "elevation": false
+  }
+ },
+ "missing": {
+  "4": "not baked yet",
+  "5": "not baked yet",
+  "8": "not baked yet",
+  "9": "not baked yet",
+  "26": "not baked yet",
+  "28": "not baked yet",
+  "35": "not baked yet",
+  "36": "not baked yet",
+  "47": "not baked yet",
+  "48": "not baked yet",
+  "57": "not baked yet",
+  "58": "not baked yet",
+  "61": "not baked yet",
+  "67": "not baked yet",
+  "71": "not baked yet",
+  "72": "not baked yet",
+  "78": "not baked yet",
+  "85": "not baked yet",
+  "86": "not baked yet",
+  "90": "not baked yet",
+  "93": "not baked yet",
+  "95": "not baked yet",
+  "96": "not baked yet",
+  "97": "not baked yet",
+  "99": "not baked yet",
+  "150": "not baked yet",
+  "175": "not baked yet",
+  "176": "RownativeGeometryUnavailableError: Catterline Return (176) starts and finishes in the same place, so its gates describe no path at all — importing it would row a few metres and stop. Attach a track (GPX, KML or GeoJSON) of the course to import it. It will also import once rownative adds a traced path for it.",
+  "179": "not baked yet",
+  "181": "not baked yet",
+  "182": "not baked yet",
+  "267": "not baked yet",
+  "273": "not baked yet"
+ }
+}
