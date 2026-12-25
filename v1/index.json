@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "writtenAt": "2026-12-24T15:13:33.996Z",
+ "writtenAt": "2026-12-25T05:54:21.364Z",
  "catalogue": 166,
  "courses": {
   "1": {
@@ -21,6 +21,24 @@
    "landscape": true,
    "elevation": false
   },
+  "4": {
+   "bakedAt": "2026-12-25T05:10:45.063Z",
+   "sourceSha": "4c90b9e1a529f1e3",
+   "bytes": 2073449,
+   "gzBytes": 367752,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true
+  },
+  "5": {
+   "bakedAt": "2026-12-25T05:33:33.949Z",
+   "sourceSha": "4cce7f9558ff7d5c",
+   "bytes": 1228446,
+   "gzBytes": 201697,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
   "6": {
    "bakedAt": "2026-12-24T14:26:13.825Z",
    "sourceSha": "914e9e76a7d630e1",
@@ -38,6 +56,24 @@
    "waterway": true,
    "landscape": true,
    "elevation": false
+  },
+  "8": {
+   "bakedAt": "2026-12-25T05:39:40.824Z",
+   "sourceSha": "5d60a69cd1a16cfa",
+   "bytes": 1101213,
+   "gzBytes": 221386,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "9": {
+   "bakedAt": "2026-12-25T05:05:38.597Z",
+   "sourceSha": "cd8899c542bbe909",
+   "bytes": 958969,
+   "gzBytes": 195930,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
   },
   "11": {
    "bakedAt": "2026-12-24T10:39:28.452Z",
@@ -162,6 +198,24 @@
    "landscape": true,
    "elevation": false
   },
+  "26": {
+   "bakedAt": "2026-12-25T05:25:26.336Z",
+   "sourceSha": "f7c2e163446f26b9",
+   "bytes": 911552,
+   "gzBytes": 149985,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true
+  },
+  "28": {
+   "bakedAt": "2026-12-25T05:01:44.908Z",
+   "sourceSha": "8e58d72d03f10e9d",
+   "bytes": 708727,
+   "gzBytes": 137157,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
   "29": {
    "bakedAt": "2026-12-24T13:31:15.528Z",
    "sourceSha": "b6c3ef8e63d31cd0",
@@ -191,6 +245,24 @@
    "waterway": true,
    "landscape": true,
    "elevation": false
+  },
+  "35": {
+   "bakedAt": "2026-12-25T04:58:38.691Z",
+   "sourceSha": "47e78cb4b7119666",
+   "bytes": 542896,
+   "gzBytes": 104160,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true
+  },
+  "36": {
+   "bakedAt": "2026-12-25T05:08:19.521Z",
+   "sourceSha": "5e92897447590572",
+   "bytes": 2094401,
+   "gzBytes": 403317,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
   },
   "37": {
    "bakedAt": "2026-12-24T13:34:05.822Z",
@@ -236,6 +308,27 @@
    "waterway": false,
    "landscape": true,
    "elevation": false
+  },
+  "47": {
+   "bakedAt": "2026-12-25T05:32:21.758Z",
+   "sourceSha": "2f4a3e0995bff47b",
+   "bytes": 2367012,
+   "gzBytes": 409862,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true,
+   "trimmed": {
+    "buildings": 1922
+   }
+  },
+  "48": {
+   "bakedAt": "2026-12-25T05:35:01.221Z",
+   "sourceSha": "e36f7de2f5e65159",
+   "bytes": 1041626,
+   "gzBytes": 175829,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
   },
   "49": {
    "bakedAt": "2026-12-24T14:04:29.767Z",
@@ -288,6 +381,39 @@
    "landscape": true,
    "elevation": false
   },
+  "57": {
+   "bakedAt": "2026-12-25T05:03:57.757Z",
+   "sourceSha": "7749dc8f27be6ac9",
+   "bytes": 2196543,
+   "gzBytes": 407062,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true,
+   "trimmed": {
+    "buildings": 2738
+   }
+  },
+  "58": {
+   "bakedAt": "2026-12-25T05:50:45.221Z",
+   "sourceSha": "68d6ebfea66fa529",
+   "bytes": 356810,
+   "gzBytes": 71119,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true
+  },
+  "61": {
+   "bakedAt": "2026-12-25T05:02:39.605Z",
+   "sourceSha": "7ef82cf6ecbd15dd",
+   "bytes": 2342224,
+   "gzBytes": 410287,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true,
+   "trimmed": {
+    "buildings": 2380
+   }
+  },
   "66": {
    "bakedAt": "2026-12-24T14:42:51.539Z",
    "sourceSha": "75f0e544694a21ea",
@@ -300,6 +426,15 @@
     "buildings": 2380
    }
   },
+  "67": {
+   "bakedAt": "2026-12-25T05:13:18.229Z",
+   "sourceSha": "368abf12c3a4c4c3",
+   "bytes": 1040232,
+   "gzBytes": 171563,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true
+  },
   "69": {
    "bakedAt": "2026-12-24T08:53:58.410Z",
    "sourceSha": "4940b11dec5fcd6a",
@@ -308,6 +443,24 @@
    "waterway": false,
    "landscape": true,
    "elevation": false
+  },
+  "71": {
+   "bakedAt": "2026-12-25T05:13:48.460Z",
+   "sourceSha": "260575f83a2f0264",
+   "bytes": 234451,
+   "gzBytes": 49147,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "72": {
+   "bakedAt": "2026-12-25T05:36:17.515Z",
+   "sourceSha": "704ccf80c7c6d91f",
+   "bytes": 260261,
+   "gzBytes": 54310,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true
   },
   "73": {
    "bakedAt": "2026-12-24T14:48:42.096Z",
@@ -348,6 +501,24 @@
     "buildings": 4292
    }
   },
+  "85": {
+   "bakedAt": "2026-12-25T05:05:47.965Z",
+   "sourceSha": "8bcd960b0ab9493f",
+   "bytes": 219321,
+   "gzBytes": 45339,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true
+  },
+  "86": {
+   "bakedAt": "2026-12-25T05:53:41.663Z",
+   "sourceSha": "b12f0e0c71c4cc7e",
+   "bytes": 261744,
+   "gzBytes": 53049,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true
+  },
   "88": {
    "bakedAt": "2026-12-24T15:12:25.011Z",
    "sourceSha": "1eaa696a6a6712c5",
@@ -357,6 +528,24 @@
    "landscape": true,
    "elevation": false
   },
+  "90": {
+   "bakedAt": "2026-12-25T05:19:38.805Z",
+   "sourceSha": "a4bcde91a0c4017c",
+   "bytes": 1380603,
+   "gzBytes": 239789,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true
+  },
+  "93": {
+   "bakedAt": "2026-12-25T05:17:31.694Z",
+   "sourceSha": "69f1c4d36a50013c",
+   "bytes": 139023,
+   "gzBytes": 29140,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
   "94": {
    "bakedAt": "2026-12-24T09:30:39.405Z",
    "sourceSha": "99355d57bfe77e7f",
@@ -365,6 +554,42 @@
    "waterway": true,
    "landscape": true,
    "elevation": false
+  },
+  "95": {
+   "bakedAt": "2026-12-25T05:39:23.278Z",
+   "sourceSha": "b49d10363694de88",
+   "bytes": 225746,
+   "gzBytes": 43016,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true
+  },
+  "96": {
+   "bakedAt": "2026-12-25T05:40:08.495Z",
+   "sourceSha": "3dd63fd8ac191a3d",
+   "bytes": 235706,
+   "gzBytes": 45827,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true
+  },
+  "97": {
+   "bakedAt": "2026-12-25T05:52:41.109Z",
+   "sourceSha": "f6fbbea0ba81ce96",
+   "bytes": 2431610,
+   "gzBytes": 393180,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
+  "99": {
+   "bakedAt": "2026-12-25T05:10:01.851Z",
+   "sourceSha": "21b970579eff19cb",
+   "bytes": 1378287,
+   "gzBytes": 264336,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true
   },
   "102": {
    "bakedAt": "2026-12-24T05:16:25.892Z",
@@ -1235,6 +1460,18 @@
     "buildings": 9480
    }
   },
+  "267": {
+   "bakedAt": "2026-12-25T05:27:36.187Z",
+   "sourceSha": "24f0572ab08b26f2",
+   "bytes": 2142541,
+   "gzBytes": 411073,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true,
+   "trimmed": {
+    "buildings": 3963
+   }
+  },
   "268": {
    "bakedAt": "2026-12-24T13:07:57.940Z",
    "sourceSha": "14146627ce465743",
@@ -1289,6 +1526,15 @@
    "landscape": true,
    "elevation": false
   },
+  "273": {
+   "bakedAt": "2026-12-25T04:59:59.897Z",
+   "sourceSha": "18efe41d75042583",
+   "bytes": 839195,
+   "gzBytes": 160531,
+   "waterway": true,
+   "landscape": true,
+   "elevation": true
+  },
   "276": {
    "bakedAt": "2026-12-24T13:09:39.200Z",
    "sourceSha": "d8d06ffdbf712c3f",
@@ -1300,38 +1546,12 @@
   }
  },
  "missing": {
-  "4": "not baked yet",
-  "5": "not baked yet",
-  "8": "not baked yet",
-  "9": "not baked yet",
-  "26": "not baked yet",
-  "28": "not baked yet",
-  "35": "not baked yet",
-  "36": "not baked yet",
-  "47": "not baked yet",
-  "48": "not baked yet",
-  "57": "not baked yet",
-  "58": "not baked yet",
-  "61": "not baked yet",
-  "67": "not baked yet",
-  "71": "not baked yet",
-  "72": "not baked yet",
-  "78": "not baked yet",
-  "85": "not baked yet",
-  "86": "not baked yet",
-  "90": "not baked yet",
-  "93": "not baked yet",
-  "95": "not baked yet",
-  "96": "not baked yet",
-  "97": "not baked yet",
-  "99": "not baked yet",
-  "150": "not baked yet",
-  "175": "not baked yet",
+  "78": "Error: Overpass failed on all 3 servers three times",
+  "150": "RownativeGeometryUnavailableError: Thyro Oefenbaantje (150) starts and finishes in the same place, so its gates describe no path at all — importing it would row a few metres and stop. Attach a track (GPX, KML or GeoJSON) of the course to import it. It will also import once rownative adds a traced path for it.",
+  "175": "RownativeGeometryUnavailableError: Stonehaven Return (175) starts and finishes in the same place, so its gates describe no path at all — importing it would row a few metres and stop. Attach a track (GPX, KML or GeoJSON) of the course to import it. It will also import once rownative adds a traced path for it.",
   "176": "RownativeGeometryUnavailableError: Catterline Return (176) starts and finishes in the same place, so its gates describe no path at all — importing it would row a few metres and stop. Attach a track (GPX, KML or GeoJSON) of the course to import it. It will also import once rownative adds a traced path for it.",
-  "179": "not baked yet",
-  "181": "not baked yet",
-  "182": "not baked yet",
-  "267": "not baked yet",
-  "273": "not baked yet"
+  "179": "Error: Overpass failed on all 4 servers three times",
+  "181": "RownativeGeometryUnavailableError: CCRC - Stonehaven Return (181) starts and finishes in the same place, so its gates describe no path at all — importing it would row a few metres and stop. Attach a track (GPX, KML or GeoJSON) of the course to import it. It will also import once rownative adds a traced path for it.",
+  "182": "RownativeGeometryUnavailableError: CCRC - Catterline Return (182) starts and finishes in the same place, so its gates describe no path at all — importing it would row a few metres and stop. Attach a track (GPX, KML or GeoJSON) of the course to import it. It will also import once rownative adds a traced path for it."
  }
 }
