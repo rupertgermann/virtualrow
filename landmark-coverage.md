@@ -9,7 +9,7 @@ Each catalogue course lists the OSM features within 300 m of its line that a row
 - **generic**: drawn by a fallback;
 - **missing**: nothing in the scene stands for it.
 
-Totals: 52 authored, 611 typed, 682 generic, 991 missing.
+Totals: 52 authored, 613 typed, 687 generic, 1044 missing.
 
 Top-20 check (FR4): skipped until the weekly usage file has data.
 
@@ -64,7 +64,7 @@ Top-20 check (FR4): skipped until the weekly usage file has data.
 | 71 | NBP 1K Sprint - Rev B - NBP 1K Sprint | 0 | 1 | 0 | 0 |
 | 72 | NBP 2K Sprint | 0 | 0 | 0 | 0 |
 | 73 | Battle of the Bridges | 0 | 3 | 6 | 2 |
-| 78 | Griggs Reservoir - Bridge to Bridge | no bundle or no coverage yet | | | |
+| 78 | Griggs Reservoir - Bridge to Bridge | 0 | 0 | 3 | 3 |
 | 79 | Griggs Reservoir - Timmy to SBC 7k | 0 | 0 | 1 | 0 |
 | 80 | Griggs Reservoir - Speakmon Regatta | 0 | 0 | 1 | 0 |
 | 84 | Foster City Lagoon - Head of the Lagoon | 0 | 1 | 4 | 0 |
@@ -115,7 +115,7 @@ Top-20 check (FR4): skipped until the weekly usage file has data.
 | 176 | Catterline Return | no bundle or no coverage yet | | | |
 | 177 | CCRC - Catterline to Stonehaven | 0 | 2 | 2 | 0 |
 | 178 | CCRC - Stonehaven to Catterline | 0 | 2 | 2 | 0 |
-| 179 | CCRC - Castle to Crane | no bundle or no coverage yet | | | |
+| 179 | CCRC - Castle to Crane | 0 | 2 | 2 | 50 |
 | 180 | CCRC - Loch Ness - Ft Augustus | 0 | 0 | 0 | 0 |
 | 181 | CCRC - Stonehaven Return | no bundle or no coverage yet | | | |
 | 182 | CCRC - Catterline Return | no bundle or no coverage yet | | | |
@@ -1293,6 +1293,17 @@ Top-20 check (FR4): skipped until the weekly usage file has data.
 | 4998 | bridge | Tamiami Trail | generic | c02-bridge-road-concrete |  |
 | 5006 | tower | way/974781775 | generic | d-osm-residential-small |  |
 
+## 78 Griggs Reservoir - Bridge to Bridge
+
+| m along | kind | name | quality | model | height error m |
+|---|---|---|---|---|---|
+| 42 | bridge | Hayden Run Road | generic | c02-bridge-road-concrete |  |
+| 379 | tower | node/1835556290 | missing |  |  |
+| 436 | tower | node/12532201175 | missing |  |  |
+| 443 | tower | node/12532201174 | missing |  |  |
+| 1523 | worship | 58 Partners Foundation Church | generic | d-osm-residential-small |  |
+| 4418 | bridge | Fishinger Road | generic | c02-bridge-road-concrete |  |
+
 ## 79 Griggs Reservoir - Timmy to SBC 7k
 
 | m along | kind | name | quality | model | height error m |
@@ -2236,6 +2247,65 @@ Top-20 check (FR4): skipped until the weekly usage file has data.
 | 1463 | historic | Barack Room | generic | d-osm-residential-small |  |
 | 6589 | worship | St Philip's Episcopal Church | typed | d-osm-church-small |  |
 | 6599 | historic | Catterline War Memorial | typed | d-osm-church-small |  |
+
+## 179 CCRC - Castle to Crane
+
+| m along | kind | name | quality | model | height error m |
+|---|---|---|---|---|---|
+| 92 | attraction | Spanish an Bower batteries | missing |  |  |
+| 120 | attraction | Duke of York's Battery | missing |  |  |
+| 145 | attraction | French Prison | missing |  |  |
+| 154 | attraction | White Tower Crag | missing |  |  |
+| 175 | historic | Dumbarton Castle | missing |  |  |
+| 177 | attraction | Duke of Argyll's Battery | missing |  |  |
+| 211 | attraction | Portcullies Arch | missing |  |  |
+| 225 | attraction | Prince of Wales Battery | missing |  |  |
+| 273 | historic | 9th Battalion (The Dunbartonshire) Argyll and Sutherland Highlanders WW1 Memorial | missing |  |  |
+| 276 | attraction | King George's Battery | missing |  |  |
+| 278 | attraction | Spur Battery | missing |  |  |
+| 281 | attraction | Crane bastion | missing |  |  |
+| 1879 | historic | Crannog | missing |  |  |
+| 4107 | historic | Crannog | missing |  |  |
+| 5005 | historic | Blantyre Monument | missing |  |  |
+| 5486 | worship | Bishopton Parish Church | missing |  |  |
+| 7046 | worship | St John Boscos Church | missing |  |  |
+| 7887 | worship | Erskine Parish Church | missing |  |  |
+| 11114 | historic | The Flying Phantom | missing |  |  |
+| 11484 | tower | Blythswood Beacon | missing |  |  |
+| 12070 | bridge | Renfrew-Yoker Bridge | generic | c02-bridge-road-concrete |  |
+| 12764 | historic | Monument Showing Engines of Paddle Steamer Clyde | missing |  |  |
+| 14042 | worship | Masjid Umar | missing |  |  |
+| 15878 | worship | St Paul's RC Church | missing |  |  |
+| 16054 | worship | The Salvation Army - Glasgow West | missing |  |  |
+| 16245 | tall-building | way/193767028 | missing |  |  |
+| 16445 | tower | way/1379424898 | missing |  |  |
+| 17726 | worship | St Anthony's RC Church | missing |  |  |
+| 17737 | historic | Govan Stone 3 | missing |  |  |
+| 17737 | historic | Govan Stone 4 | missing |  |  |
+| 17738 | historic | Govan Stone 2 | missing |  |  |
+| 17739 | historic | Govan Stone 5 | missing |  |  |
+| 17739 | historic | Govan Stone 6 | missing |  |  |
+| 17747 | worship | Govan Old Parish Church | missing |  |  |
+| 17791 | historic | War Memorial | missing |  |  |
+| 17823 | historic | Sir William Pearce | missing |  |  |
+| 17926 | historic | John Aiken Memorial Fountain | missing |  |  |
+| 17953 | historic | node/13988067500 | missing |  |  |
+| 17958 | bridge | Govan-Partick Bridge | typed | c06-bridge-foot-suspension |  |
+| 17960 | historic | Mary Barbour Statue | missing |  |  |
+| 17975 | worship | Govan & Linthouse Parish Church | missing |  |  |
+| 18051 | historic | Glenlee | missing |  |  |
+| 18775 | attraction | The Clydeside Distillery | missing |  |  |
+| 18959 | tower | Glasgow Tower | missing |  |  |
+| 18991 | attraction | node/13261744124 | missing |  |  |
+| 19160 | historic | node/13176762225 | missing |  |  |
+| 19167 | bridge | Millennium Bridge | typed | c06-bridge-foot-suspension |  |
+| 19171 | historic | node/13176762224 | missing |  |  |
+| 19262 | tall-building | Crowne Plaza Hotel | missing |  |  |
+| 19372 | bridge | bell_bridge | generic | c02-bridge-road-concrete |  |
+| 19399 | tall-building | SEC Armadillo | missing |  |  |
+| 19649 | tall-building | QE3 | missing |  |  |
+| 19649 | tall-building | Courtyard by Marriott Glasgow SEC | missing |  |  |
+| 19649 | historic | Finnieston Crane | missing |  |  |
 
 ## 184 Seekonk R HOTS Course
 

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "writtenAt": "2026-12-25T05:54:21.364Z",
+ "writtenAt": "2026-12-26T05:00:48.669Z",
  "catalogue": 166,
  "courses": {
   "1": {
@@ -471,6 +471,15 @@
    "landscape": true,
    "elevation": false
   },
+  "78": {
+   "bakedAt": "2026-12-26T04:59:57.364Z",
+   "sourceSha": "124405fcc7809137",
+   "bytes": 653598,
+   "gzBytes": 140921,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true
+  },
   "79": {
    "bakedAt": "2026-12-24T14:58:33.043Z",
    "sourceSha": "56a367edbd836e7f",
@@ -917,6 +926,18 @@
    "waterway": false,
    "landscape": true,
    "elevation": true
+  },
+  "179": {
+   "bakedAt": "2026-12-26T04:59:45.143Z",
+   "sourceSha": "e9e7fb45315bb1f5",
+   "bytes": 12703437,
+   "gzBytes": 2061591,
+   "waterway": false,
+   "landscape": true,
+   "elevation": true,
+   "trimmed": {
+    "buildings": 10667
+   }
   },
   "180": {
    "bakedAt": "2026-12-24T12:32:43.114Z",
@@ -1546,11 +1567,9 @@
   }
  },
  "missing": {
-  "78": "Error: Overpass failed on all 3 servers three times",
   "150": "RownativeGeometryUnavailableError: Thyro Oefenbaantje (150) starts and finishes in the same place, so its gates describe no path at all — importing it would row a few metres and stop. Attach a track (GPX, KML or GeoJSON) of the course to import it. It will also import once rownative adds a traced path for it.",
   "175": "RownativeGeometryUnavailableError: Stonehaven Return (175) starts and finishes in the same place, so its gates describe no path at all — importing it would row a few metres and stop. Attach a track (GPX, KML or GeoJSON) of the course to import it. It will also import once rownative adds a traced path for it.",
   "176": "RownativeGeometryUnavailableError: Catterline Return (176) starts and finishes in the same place, so its gates describe no path at all — importing it would row a few metres and stop. Attach a track (GPX, KML or GeoJSON) of the course to import it. It will also import once rownative adds a traced path for it.",
-  "179": "Error: Overpass failed on all 4 servers three times",
   "181": "RownativeGeometryUnavailableError: CCRC - Stonehaven Return (181) starts and finishes in the same place, so its gates describe no path at all — importing it would row a few metres and stop. Attach a track (GPX, KML or GeoJSON) of the course to import it. It will also import once rownative adds a traced path for it.",
   "182": "RownativeGeometryUnavailableError: CCRC - Catterline Return (182) starts and finishes in the same place, so its gates describe no path at all — importing it would row a few metres and stop. Attach a track (GPX, KML or GeoJSON) of the course to import it. It will also import once rownative adds a traced path for it."
  }
